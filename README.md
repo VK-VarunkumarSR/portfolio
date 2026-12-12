@@ -38,7 +38,7 @@
 ---
 
 ## Update Resume Link
-Once deployed, you'll get a URL like `https://varun-portfolio.vercel.app`
+Once deployed, you'll get a URL like `https://portfolio-iota-coral-87.vercel.app/`
 Add it to:
 - Your LaTeX resume header
 - Your LinkedIn profile
